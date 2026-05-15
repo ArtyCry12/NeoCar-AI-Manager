@@ -1,0 +1,22 @@
+{
+  "welcome_first": "Welcome to NEOCAR! We help with sales, rental, service and parts for warehouse equipment. Choose your language:",
+  "welcome_repeat": "Welcome back to NEOCAR! How can we help?",
+  "pick_language": "Choose language:",
+  "language_set": "Interface language: English.",
+  "menu_consult": "Consultation",
+  "menu_rent": "Equipment rental",
+  "menu_service": "Service / repair",
+  "menu_parts": "Spare parts",
+  "menu_manager": "Contact manager",
+  "help": "Commands: /start — menu, /menu — sections, /language — language, /contact — contacts. Just type your question.",
+  "contact": "NEOCAR — warehouse equipment in Moldova. Message us here or ask for a manager.",
+  "ai_fallback": "Our assistant is temporarily unavailable. We forwarded your request — we will reply soon.",
+  "ai_cannot": "I will pass this to a colleague and get back to you shortly.",
+  "nudge_cold": "Hello! Need help with equipment or service? Message us.",
+  "after_hours": "Thanks! Our team replies during business hours (09:00–20:00).",
+  "menu_prompt_consult": "Tell us your warehouse task — we will suggest a solution.",
+  "menu_prompt_rent": "Share duration, capacity and site conditions for rental.",
+  "menu_prompt_service": "Describe the breakdown or maintenance needed.",
+  "menu_prompt_parts": "Share machine model and part needed — we check stock.",
+  "menu_prompt_manager": "Forwarding to a manager. Please note urgency."
+}

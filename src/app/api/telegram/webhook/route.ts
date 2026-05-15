@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getEnv } from "@/env";
 import { routeTelegramMessage } from "@/lib/conversation-service";
+import { routeTelegramCallback } from "@/lib/telegram-callbacks";
 import type { TelegramUpdate } from "@/lib/telegram-types";
 
 export async function POST(req: NextRequest) {
@@ -14,7 +15,9 @@ export async function POST(req: NextRequest) {
 
   const update = (await req.json()) as TelegramUpdate;
   try {
-    if (update.message) {
+    if (update.callback_query) {
+      await routeTelegramCallback(update.callback_query);
+    } else if (update.message) {
       await routeTelegramMessage(update.message);
     }
   } catch (e) {

@@ -1,12 +1,11 @@
 import type { EscalationConfig } from "@/lib/config-json";
 
-const MANAGER_LITERALS = ["менеджер", "звоните"];
+const MANAGER_LITERALS = ["менеджер", "звоните", "manager", "managerul"];
 
 export type EscalationReason =
   | "score"
   | "keyword"
   | "manager_request"
-  | "ai_failures"
   | "after_hours";
 
 export function detectKeywordEscalation(
@@ -28,10 +27,10 @@ export function detectManagerLiteral(text: string): boolean {
   return MANAGER_LITERALS.some((w) => lower.includes(w));
 }
 
+/** Business HOT LEAD triggers only — never ai_failures. */
 export function shouldEscalate(params: {
   text: string;
   leadScore: number | null;
-  consecutiveAiFailures: number;
   afterHours: boolean;
   escalationCfg: EscalationConfig;
 }): { escalate: boolean; reasons: EscalationReason[] } {
@@ -41,9 +40,12 @@ export function shouldEscalate(params: {
   if (detectKeywordEscalation(params.text, params.escalationCfg))
     reasons.push("keyword");
   if (detectManagerLiteral(params.text)) reasons.push("manager_request");
-  if (params.consecutiveAiFailures >= 2) reasons.push("ai_failures");
   if (params.afterHours) reasons.push("after_hours");
   return { escalate: reasons.length > 0, reasons };
+}
+
+export function shouldTechAlert(consecutiveAiFailures: number): boolean {
+  return consecutiveAiFailures >= 2;
 }
 
 export function formatEscalationReasons(reasons: EscalationReason[]): string {

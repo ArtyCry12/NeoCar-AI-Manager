@@ -32,7 +32,22 @@ const envSchema = z.object({
       "Спасибо за сообщение! Наша команда ответит завтра в 9:00.",
     ),
   TELEGRAM_BOT_USERNAME: z.string().optional(),
+  GEMINI_MODEL: z
+    .string()
+    .optional()
+    .transform((v) =>
+      v && v.trim().length > 0 ? v.trim() : "gemini-2.0-flash",
+    ),
+  APP_PUBLIC_URL: z.string().url().optional(),
 });
+
+export function getPublicAppUrl(env: Env = getEnv()): string {
+  return (
+    env.APP_PUBLIC_URL ??
+    env.NEXT_PUBLIC_APP_URL ??
+    "http://localhost:3000"
+  );
+}
 
 export type Env = z.infer<typeof envSchema>;
 
@@ -51,6 +66,3 @@ export function getEnv(): Env {
   return cached;
 }
 
-export function resetEnvCache(): void {
-  cached = null;
-}

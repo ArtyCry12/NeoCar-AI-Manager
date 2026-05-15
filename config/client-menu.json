@@ -1,0 +1,9 @@
+{
+  "buttons": [
+    { "id": "consult", "callback": "menu:consult" },
+    { "id": "rent", "callback": "menu:rent" },
+    { "id": "service", "callback": "menu:service" },
+    { "id": "parts", "callback": "menu:parts" },
+    { "id": "manager", "callback": "menu:manager" }
+  ]
+}

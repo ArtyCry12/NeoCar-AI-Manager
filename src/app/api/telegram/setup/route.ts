@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getEnv } from "@/env";
-import { setBotCommands } from "@/lib/telegram";
+import { setAdminBotCommands, setClientBotCommands } from "@/lib/telegram";
 
 export async function POST(req: NextRequest) {
   const env = getEnv();
@@ -8,6 +8,7 @@ export async function POST(req: NextRequest) {
   if (!env.CRON_SECRET || secret !== env.CRON_SECRET) {
     return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   }
-  await setBotCommands();
+  await setClientBotCommands();
+  await setAdminBotCommands();
   return NextResponse.json({ ok: true });
 }

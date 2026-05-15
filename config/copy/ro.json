@@ -1,0 +1,22 @@
+{
+  "welcome_first": "Bun venit la NEOCAR! Vă ajutăm cu vânzare, închiriere, service și piese pentru echipamente de depozit. Alegeți limba:",
+  "welcome_repeat": "Bine ați revenit la NEOCAR! Cu ce vă putem ajuta?",
+  "pick_language": "Alegeți limba:",
+  "language_set": "Limba interfeței: română.",
+  "menu_consult": "Consultație",
+  "menu_rent": "Închiriere utilaje",
+  "menu_service": "Service / reparații",
+  "menu_parts": "Piese",
+  "menu_manager": "Contact manager",
+  "help": "Comenzi: /start — meniu, /menu — secțiuni, /language — limbă, /contact — contact. Scrieți întrebarea — consultantul răspunde.",
+  "contact": "NEOCAR — echipamente de depozit în Moldova. Scrieți aici sau cereți managerul.",
+  "ai_fallback": "Consultantul este temporar indisponibil. Am transmis cererea echipei — răspundem în curând.",
+  "ai_cannot": "Transmit colegului — revenim cu răspuns în curând.",
+  "nudge_cold": "Bună! Vă putem ajuta cu utilaje sau service? Scrieți-ne.",
+  "after_hours": "Mulțumim! Echipa răspunde în program (09:00–20:00).",
+  "menu_prompt_consult": "Spuneți-ne sarcina — găsim soluția potrivită.",
+  "menu_prompt_rent": "Indicați termenul, capacitatea și condițiile — selectăm utilajul.",
+  "menu_prompt_service": "Descrieți defecțiunea sau mentenanța — organizăm intervenția.",
+  "menu_prompt_parts": "Model utilaj și piesa necesară — verificăm stocul.",
+  "menu_prompt_manager": "Transmit managerului. Menționați urgența."
+}

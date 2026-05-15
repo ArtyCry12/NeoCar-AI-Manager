@@ -1,0 +1,11 @@
+{
+  "cold": { "file": "interest/cold.png", "silent": true, "label": "Холодный лид" },
+  "curious": { "file": "interest/curious.png", "silent": true, "label": "Заинтересованный лид" },
+  "warm": { "file": "interest/warm.png", "silent": true, "label": "Тёплый-средний лид" },
+  "hot": { "file": "interest/hot.png", "silent": false, "label": "Горячий лид" },
+  "ready_to_buy": {
+    "file": "interest/ready_to_buy.png",
+    "silent": false,
+    "label": "Готовый 100% лид"
+  }
+}
