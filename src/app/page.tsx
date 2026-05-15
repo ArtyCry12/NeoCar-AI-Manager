@@ -31,10 +31,21 @@ export default function Home() {
           </code>
         </li>
         <li>
-          Apply Supabase migration:{" "}
+          Apply Supabase migration in SQL Editor, then{" "}
           <code className="rounded bg-zinc-100 px-1 py-0.5 text-sm dark:bg-zinc-800">
-            supabase/migrations/001_omni_comm.sql
+            npm run check:supabase
           </code>
+        </li>
+        <li>
+          Repo:{" "}
+          <a
+            className="underline"
+            href="https://github.com/ArtyCry12/NeoCar-AI-Manager"
+            target="_blank"
+            rel="noreferrer"
+          >
+            NeoCar-AI-Manager
+          </a>
         </li>
       </ul>
     </main>

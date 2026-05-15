@@ -41,9 +41,12 @@ const lines = [
   `NEXT_PUBLIC_APP_URL=${process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000"}`,
   `CRON_SECRET=${process.env.CRON_SECRET ?? cronSecret}`,
   `TELEGRAM_WEBHOOK_SECRET=${process.env.TELEGRAM_WEBHOOK_SECRET ?? webhookSecret}`,
-  "BUSINESS_TIMEZONE=Europe/Chisinau",
+  `BUSINESS_TIMEZONE=${process.env.BUSINESS_TIMEZONE ?? "Europe/Chisinau"}`,
+  process.env.AFTER_HOURS_MESSAGE
+    ? `AFTER_HOURS_MESSAGE=${esc(process.env.AFTER_HOURS_MESSAGE)}`
+    : "",
   "",
-];
+].filter(Boolean);
 
 writeFileSync(join(root, ".env.local"), lines.join("\n"), "utf8");
 console.log("Wrote .env.local");

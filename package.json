@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "env:generate": "node scripts/generate-env-local.mjs",
-    "env:validate": "node scripts/validate-env.mjs"
+    "env:validate": "node scripts/validate-env.mjs",
+    "check:supabase": "node scripts/check-supabase.mjs"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
