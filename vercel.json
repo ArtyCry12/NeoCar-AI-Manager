@@ -6,7 +6,15 @@
     },
     {
       "path": "/api/cron/queue-flush",
+      "schedule": "15 7 * * *"
+    },
+    {
+      "path": "/api/cron/client-nudges",
       "schedule": "30 7 * * *"
+    },
+    {
+      "path": "/api/cron/admin-digest",
+      "schedule": "45 7 * * *"
     }
   ]
 }

@@ -9,7 +9,11 @@
     "lint": "eslint",
     "env:generate": "node scripts/generate-env-local.mjs",
     "env:validate": "node scripts/validate-env.mjs",
-    "check:supabase": "node scripts/check-supabase.mjs"
+    "check:supabase": "node scripts/check-supabase.mjs",
+    "assets:placeholders": "node scripts/generate-placeholder-assets.mjs",
+    "telegram:setup": "node scripts/telegram-setup.mjs",
+    "telegram:webhook": "node scripts/telegram-webhook.mjs",
+    "migration:002": "node scripts/apply-migration-002.mjs"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

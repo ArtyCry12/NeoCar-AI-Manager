@@ -70,6 +70,16 @@ if (!/^\d{2}:\d{2}-\d{2}:\d{2}$/.test(env.WORKING_HOURS ?? "")) {
   ok = false;
 }
 
+if (!env.CRON_SECRET?.trim()) {
+  console.warn("CRON_SECRET missing — Vercel crons will return 401 in production.");
+}
+if (!env.TELEGRAM_WEBHOOK_SECRET?.trim()) {
+  console.warn("TELEGRAM_WEBHOOK_SECRET missing — webhook is not secret-protected.");
+}
+if (!env.NEXT_PUBLIC_APP_URL?.trim() && !env.APP_PUBLIC_URL?.trim()) {
+  console.warn("Set NEXT_PUBLIC_APP_URL or APP_PUBLIC_URL for Telegram photo URLs.");
+}
+
 if (ok) {
   console.log("Env structure OK (check placeholder warnings for production).");
   process.exit(0);

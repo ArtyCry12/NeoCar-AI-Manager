@@ -37,6 +37,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# cursor temp uploads (copies already in public/bot-assets)
+/assets/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
